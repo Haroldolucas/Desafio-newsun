@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Desafio NewSun - Plataforma de Simulação
 
-## Getting Started
+Este projeto foi desenvolvido a partir de um desafio técnico proposto pela NewSun.
 
-First, run the development server:
+A proposta era construir uma aplicação completa para gerenciamento de simulações, permitindo cadastrar, listar, editar e excluir dados.  
+Mais do que apenas entregar as funcionalidades, foquei em entender como cada parte da aplicação se conecta — do frontend ao banco de dados.
 
-```bash
+Foi um projeto importante na minha evolução como Desenvolvedor Web, principalmente pela integração entre as camadas da aplicação.
+
+---
+
+## Funcionalidades
+
+- Cadastro de simulações
+- Listagem de registros salvos
+- Edição de nome, email e telefone
+- Exclusão de simulações
+
+---
+
+## Tecnologias Utilizadas
+
+### Frontend
+- Next.js
+- React
+- TypeScript
+- TailwindCSS
+- Axios
+
+### Backend
+- Node.js
+- Express
+
+### Banco de Dados
+- MySQL
+- Prisma ORM
+
+---
+
+## Screenshots do Projeto
+
+### Página Inicial
+![Home](./public/readme/home.jpeg)
+
+### Página de Simulação
+![Simular](./public/readme/simular.jpeg)
+
+### Página de Listagem
+![Listagem](./public/readme/listagem.jpeg)
+
+---
+
+## Aprendizados
+
+Durante o desenvolvimento enfrentei desafios como:
+
+- Integração entre frontend e backend
+- Tratamento de erros (404 e 500)
+- Configuração de rotas dinâmicas
+- Ajustes em migrations com Prisma
+- Organização do projeto e versionamento com Git
+
+Esse projeto reforçou minha base em desenvolvimento full stack e aumentou minha segurança ao trabalhar com APIs e banco de dados.
+
+---
+
+## Como rodar o projeto
+
+1. Clone o repositório:
+git clone https://github.com/Haroldolucas/Desafio-newsun.git
+
+2. Instale as dependências:
+npm install
+
+3. Configure o arquivo `.env` com sua conexão MySQL
+
+4. Execute as migrations:
+npx prisma migrate dev
+
+5. Inicie o projeto:
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
