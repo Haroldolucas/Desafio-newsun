@@ -14,7 +14,11 @@ export default function EditarSimulacao() {
   async function handleUpdate(e: React.FormEvent) {
     e.preventDefault()
     try {
-      await axios.put(`/api/simulacoes/${id}`, { nome, email, telefone })
+      await axios.put(`http://localhost:3000/simulacoes/${id}`, {
+  nome,
+  email,
+  telefone
+})
       alert('Simulação atualizada com sucesso!')
       router.push(`/simulacao/${id}`)
     } catch (err) {

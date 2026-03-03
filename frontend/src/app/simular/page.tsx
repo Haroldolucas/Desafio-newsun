@@ -61,6 +61,7 @@ export default function Simular() {
 
   return (
     <div className="relative min-h-screen w-full flex flex-col items-center justify-center p-4">
+      
       {/* Background */}
 
       <div className="relative z-10 mb-8">
